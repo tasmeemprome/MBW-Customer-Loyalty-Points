@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# libraries (restored by composer install / npm install)
+node_modules/
+vendor/
+
+# build output, logs, backups
+dist/
+*.log
+*.sql
+*.zip
+mbw-backup/
+
+# update staging copy and local scripts; the live code is in mbw-api/
+/backend/
+update-server.bat
